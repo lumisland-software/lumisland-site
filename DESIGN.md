@@ -53,7 +53,8 @@ site is deliberately quiet, readable and grounded in existing products.
 - Evidence: existing service pages, product links, founder biography and README.
 - Primary visitor journey: understand the expertise, explore a product, contact.
 - No invented clients, testimonials, awards, growth metrics or experience claims.
-- The lighthouse mark and founder photograph remain identifiable.
+- The lighthouse mark remains identifiable. Founder presentation uses text only;
+  personal portraits were removed at the user’s request on 2026-10-10.
 - Runtime owner: `css/premium.css` variables. This file documents those values;
   no generated theme or separate token library. Existing product styles are loaded
   first, then the shared premium layer, on every public HTML page.

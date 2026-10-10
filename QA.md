@@ -146,3 +146,12 @@ Não se afirma uma auditoria completa WCAG nem teste de entrega externa de e-mai
 - Mudança para PT durante o carregamento inicial do idioma guardado cancela o
   pedido anterior e mantém seletor, conteúdo e atributo lang sincronizados.
 - Auditor estrito: mantêm-se as 16 ocorrências conhecidas, sem novas categorias.
+
+## Remoção do retrato — 10/10/2026
+
+- Retrato removido da home e de Sobre; as duas versões WebP saem da publicação.
+- Home com título e apresentação em duas colunas, empilhadas no telemóvel; cartão
+  de Sobre ajustado para texto. Mantidos nome, biografia e ligações de contacto.
+- check_site.py, check_i18n.py (916 textos ativos) e sintaxe dos três scripts passam.
+- Auditor estrito mantém as mesmas 16 ocorrências conhecidas; nenhuma nova.
+- Prévia local revista no browser em desktop e 390px, sem overflow ou imagens partidas.

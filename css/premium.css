@@ -219,14 +219,12 @@ body:has(.cookie-banner) .whatsapp-floating { visibility: hidden; }
 .process-rail article > span { font: 11px var(--mono); color: #93b0ff; }
 .process-rail h3 { margin: 28px 0 14px; font-size: 25px; font-weight: 400; }
 .process-rail p { color: var(--muted-light); font-size: 14px; line-height: 1.8; }
-.studio-person { display: grid; grid-template-columns: .75fr 1.25fr; gap: 90px; align-items: center; }
-.portrait-wrap { position: relative; max-width: 420px; }
-.portrait-wrap img { width: 100%; height: 450px; object-fit: cover; object-position: center 30%; border-radius: 18px; filter: saturate(.7); }
-.portrait-note { position: absolute; right: -24px; bottom: 26px; background: white; border: 1px solid var(--line); padding: 16px 23px; border-radius: 10px; font-size: 13px; box-shadow: 0 8px 30px #17213b10; }
-.portrait-note small { display: block; color: var(--muted); font-size: 10px; margin-top: 5px; }
-.person-copy h2 { font-size: clamp(40px,4.5vw,62px); font-weight: 500; max-width: 650px; }
+.studio-person { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; align-items: center; }
+.person-heading h2 { font-size: clamp(40px,4.5vw,62px); font-weight: 500; max-width: 650px; }
 .person-copy > p:not(.eyebrow) { color: var(--muted); line-height: 1.85; margin: 25px 0; max-width: 540px; }
 .person-copy .text-action { padding-left: 0; }
+.person-signature { font-family: var(--display); font-size: 26px; }
+.person-signature small { display: block; margin-top: 8px; color: var(--muted); font-family: var(--body); font-size: 13px; }
 .sector-line { margin-top: 80px; padding-top: 25px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 25px; color: var(--muted); font-size: 12px; }
 .sector-line p { max-width: 630px; line-height: 1.8; }
 .studio-contact .contact-copy h2 { font-weight: 500; }
@@ -269,8 +267,7 @@ body:has(.cookie-banner) .whatsapp-floating { visibility: hidden; }
 .about-hero h1 { font-size: clamp(56px,6.2vw,86px); font-weight: 500; }
 .about-hero h1 span, .about-hero .eyebrow { color: var(--blue); }
 .about-lead { color: var(--muted); font-size: 17px; line-height: 1.8; }
-.founder-card { background: white; border-color: var(--line); border-radius: 20px; padding: 12px 12px 24px; box-shadow: 0 20px 65px #17213b0c; }
-.founder-photo { border-radius: 12px; height: auto; aspect-ratio: 1 / 1.1; }
+.founder-card { background: white; border-color: var(--line); border-radius: 20px; padding: 32px 20px; box-shadow: 0 20px 65px #17213b0c; }
 .founder-card p { color: var(--muted); }
 .founder-card span { color: var(--blue); }
 .workshop-hero { background: radial-gradient(ellipse at 80% 30%,#1e4175,var(--ink-deep) 70%); }
@@ -377,16 +374,13 @@ body:has(.cookie-banner) .whatsapp-floating { visibility: hidden; }
   .project-surface { border-radius: 14px; }
   .project-meta h3 { font-size: 22px; }
   .capability-layout, .studio-person { grid-template-columns: 1fr; gap: 40px; }
-  .capability-intro h2, .person-copy h2 { font-size: 43px; }
+  .capability-intro h2, .person-heading h2 { font-size: 43px; }
   .capability-intro > p:not(.eyebrow) { max-width: 450px; }
   .statement-top { padding-bottom: 32px; }
   .statement-top > span { display: none; }
   .studio-statement h2 { margin: 38px 0 45px; font-size: 44px; }
   .process-rail { grid-template-columns: 1fr; gap: 30px; }
   .process-rail h3 { margin-top: 18px; }
-  .portrait-wrap { width: calc(100% - 15px); max-width: 400px; }
-  .portrait-wrap img { height: 390px; }
-  .portrait-note { right: -15px; }
   .sector-line { margin-top: 50px; flex-direction: column; align-items: start; }
   .contact-section { padding: 76px 0; }
   .contact-copy h2 { font-size: 47px; }
