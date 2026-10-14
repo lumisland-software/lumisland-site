@@ -1,4 +1,8 @@
 .site-language { position: relative; flex: 0 0 auto; margin-left: 0; }
+.locale-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; padding-block: 24px; font-size: 12px; color: var(--muted, #5d6980); }
+.locale-links a { min-height: 32px; display: inline-flex; align-items: center; text-underline-offset: 4px; }
+.locale-links a:hover,.locale-links a[aria-current] { color: var(--primary, #3159dc); text-decoration: underline; }
+.locale-links a:focus-visible { outline: 2px solid var(--primary, #3159dc); outline-offset: 4px; }
 .site-language select { width: 108px; min-height: 44px; padding: 8px; border: 1px solid var(--line,#dbe2ef); border-radius: 10px; background: #fff; color: #17213b; font: 12px var(--body,Arial,sans-serif); cursor: pointer; }
 .site-language select:focus-visible { outline: 2px solid var(--accent,#3159dc); outline-offset: 3px; }
 .locale-status { position: absolute; top: calc(100% + 8px); right: 0; width: 235px; padding: 10px 14px; border: 1px solid #dbe2ef; border-radius: 10px; background: white; color: #17213b; font-size: 12px; line-height: 1.5; box-shadow: 0 8px 25px #17213b15; }

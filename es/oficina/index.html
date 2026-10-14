@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es-ES" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller Lumisland | Software de gestión de talleres</title>
+  <meta name="description" content="Prueba del software de gestión para talleres de automoción durante 5 días. Órdenes de servicio, clientes, vehículos, agenda, stock, documentos, pagos y reportes en un solo sistema.">
+  <meta name="theme-color" content="#081220">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.googletagmanager.com https://www.google.com https://www.google.pt https://googleads.g.doubleclick.net https://www.facebook.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://connect.facebook.net; connect-src 'self' https://www.googletagmanager.com https://www.google.com https://www.google.pt https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.facebook.com; base-uri 'self'; form-action 'self' https://formsubmit.co; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Outfit:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css?v=20260923-2">
+  <link rel="stylesheet" href="/css/oficina.css?v=20260728-1">
+  <script src="/js/analytics.js?v=20261014-2" defer></script>
+  <link rel="stylesheet" href="/css/premium.css?v=20260923-2">
+<link rel="stylesheet" href="/css/solutions.css?v=20260925-3">
+<link rel="stylesheet" href="/css/i18n.css?v=20261014-2">
+<script src="/js/i18n.js?v=20261014-2" defer></script>
+<link rel="stylesheet" href="/css/motion.css?v=20261014-1">
+<script src="/js/motion.js?v=20261014-1" defer></script>
+<!-- seo:start -->
+<meta name="page-route" content="/oficina/">
+<link rel="canonical" href="https://lumisland.pt/es/oficina/">
+<link rel="alternate" hreflang="pt" href="https://lumisland.pt/oficina/">
+<link rel="alternate" hreflang="en" href="https://lumisland.pt/en/oficina/">
+<link rel="alternate" hreflang="es" href="https://lumisland.pt/es/oficina/">
+<link rel="alternate" hreflang="fr" href="https://lumisland.pt/fr/oficina/">
+<link rel="alternate" hreflang="de" href="https://lumisland.pt/de/oficina/">
+<link rel="alternate" hreflang="it" href="https://lumisland.pt/it/oficina/">
+<link rel="alternate" hreflang="x-default" href="https://lumisland.pt/oficina/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Lumisland">
+<meta property="og:title" content="Taller Lumisland | Software de gestión de talleres">
+<meta property="og:description" content="Prueba del software de gestión para talleres de automoción durante 5 días. Órdenes de servicio, clientes, vehículos, agenda, stock, documentos, pagos y reportes en un solo sistema.">
+<meta property="og:url" content="https://lumisland.pt/es/oficina/">
+<meta property="og:image" content="https://lumisland.pt/assets/images/lumisland-workshop-hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lumisland.pt/assets/images/lumisland-workshop-hero.png">
+<meta name="twitter:title" content="Taller Lumisland | Software de gestión de talleres">
+<meta name="twitter:description" content="Prueba del software de gestión para talleres de automoción durante 5 días. Órdenes de servicio, clientes, vehículos, agenda, stock, documentos, pagos y reportes en un solo sistema.">
+<script type="application/ld+json" id="site-schema">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lumisland.pt/#organization","name":"Lumisland","url":"https://lumisland.pt/","logo":"https://lumisland.pt/assets/icons/favicon.svg","email":"contacto@lumisland.pt","telephone":"+351926741263","sameAs":["https://github.com/lumisland-software"],"founder":{"@type":"Person","name":"Michael Claro","url":"https://lumisland.pt/sobre/"}},{"@type":"WebSite","@id":"https://lumisland.pt/#website","url":"https://lumisland.pt/","name":"Lumisland","publisher":{"@id":"https://lumisland.pt/#organization"},"inLanguage":["pt-PT","en-GB","es-ES","fr-FR","de-DE","it-IT"]},{"@type":"WebPage","@id":"https://lumisland.pt/es/oficina/#webpage","url":"https://lumisland.pt/es/oficina/","name":"Taller Lumisland | Software de gestión de talleres","description":"Prueba del software de gestión para talleres de automoción durante 5 días. Órdenes de servicio, clientes, vehículos, agenda, stock, documentos, pagos y reportes en un solo sistema.","inLanguage":"es-ES","isPartOf":{"@id":"https://lumisland.pt/#website"},"publisher":{"@id":"https://lumisland.pt/#organization"},"mainEntity":{"@id":"https://lumisland.pt/oficina/#solution"},"breadcrumb":{"@id":"https://lumisland.pt/es/oficina/#breadcrumb"}},{"@id":"https://lumisland.pt/oficina/#solution","name":"Taller Lumisland","url":"https://lumisland.pt/es/oficina/","description":"Prueba del software de gestión para talleres de automoción durante 5 días. Órdenes de servicio, clientes, vehículos, agenda, stock, documentos, pagos y reportes en un solo sistema.","provider":{"@id":"https://lumisland.pt/#organization"},"@type":"SoftwareApplication","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","url":"https://lumisland.pt/es/oficina/#plano","priceCurrency":"EUR","price":"50","priceSpecification":{"@type":"UnitPriceSpecification","priceCurrency":"EUR","price":"50","unitCode":"MON"}}},{"@type":"BreadcrumbList","@id":"https://lumisland.pt/es/oficina/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Lumisland","item":"https://lumisland.pt/es/"},{"@type":"ListItem","position":2,"name":"Taller Lumisland","item":"https://lumisland.pt/es/oficina/"}]}]}</script>
+<!-- seo:end -->
+<script type="application/json" id="page-i18n">{"texts":{"0":"Lumisland Oficina | Software de gestão para oficinas","1":"Saltar para o conteúdo","4":"Soluções ","6":"Beleza e bem-estar","7":"Agenda e gestão para marcações","8":"Oficinas mecânicas","9":"Software de gestão para oficinas","10":"Frotas TVDE","11":"Dashboard de ganhos, despesas e pagamentos","12":"Criação de websites","13":"Websites profissionais para empresas","14":"Recursos","15":"Como funciona","16":"Plano","17":"Perguntas","18":"Sobre","19":"Testar 5 dias ","21":" Software de gestão para oficinas automóvel","22":"Menos papéis.","23":"Mais controlo sobre ","24":"cada serviço.","25":"Acompanhe ordens de serviço, clientes, veículos, agenda, stock, documentos e equipa num único sistema — da entrada do veículo ao pagamento e recibo.","26":"Testar grátis por 5 dias ","28":"Ver o que inclui","30":"/mês por oficina","31":"Plano ajustado","32":"à dimensão e às necessidades da operação","33":"5 dias de teste gratuito","34":"Configuração assistida","35":"Acesso online em computador e telemóvel","37":"Gestão ligada.","38":"Do início ao fim.","40":"OF","41":"Visão geral","42":"Bom dia, Oficina Central","43":"+ Nova OS","44":"OS em curso","46":"3 aguardam aprovação","47":"Faturado este mês","50":"Por receber","52":"5 pagamentos pendentes","53":"Serviços e documentos","54":"Ver todos","57":"Em diagnóstico","60":"A pagamento","64":"Hoje","65":"26 jul.","67":"Revisão completa","71":"BMW Série 1","73":"Entrega e recibo","76":"Histórico completo","77":"Cliente, veículo, OS e documentos","79":"Documentos e pagamentos","80":"Notas e recibos associados à OS","81":"A operação, num só lugar.","83":"Entrada do veículo","87":"Orçamento","89":"Execução","91":"Pagamento e recibo","92":" Tudo ligado","93":"Da oficina para o ecrã.","94":"Sem perder o ritmo.","95":" Num único sistema","96":"O essencial para gerir a operação diária.","97":"Veja o estado da oficina num relance.","99":"Ordens de serviço","100":"Recebido","101":"Orçamento","102":"Execução","104":"Clientes, veículos e agenda","105":"Hoje","110":"Stock e fornecedores","112":"Documentos e pagamentos","114":"Pagamento","116":" Funcionamento","117":"Comece acompanhado. Decida com o sistema à frente.","118":"5 dias para experimentar com acompanhamento.","121":"Peça acesso","124":"Teste na oficina","127":"Decida com confiança","128":" Planos Lumisland Oficina","129":"Um preço simples para começar.","130":"Planos adaptados ao tamanho da oficina, número de utilizadores e necessidades operacionais.","131":"Migração de dados, integrações externas e personalizações são avaliadas separadamente antes de qualquer compromisso.","132":"A partir de","134":"/ mês","135":"Acesso ao sistema online","136":"Ordens de serviço, clientes e veículos","137":"Agenda, stock, fornecedores e preçário","138":"Documentos, pagamentos e recibos","139":"Utilizadores, permissões e relatórios","140":"Configuração inicial assistida","141":"Começar teste de 5 dias ","143":"O teste de 5 dias não exige pagamento.","144":" Perguntas frequentes","145":"Antes de mudar a rotina, tire as dúvidas.","146":"Preciso instalar alguma coisa?","147":"Não. O sistema funciona online através do navegador e adapta-se a computador, tablet e telemóvel.","148":"Como funciona o teste de 5 dias?","149":"Depois do pedido, preparamos o acesso e enviamos as credenciais. Durante cinco dias pode utilizar o sistema online e esclarecer dúvidas connosco.","150":"O plano inclui personalizações?","151":"O plano inclui o produto existente e a configuração base. Funcionalidades exclusivas, migrações e integrações são analisadas e orçamentadas separadamente.","152":"Consigo controlar o acesso da equipa?","153":"Sim. O sistema inclui utilizadores e permissões para limitar ações de acordo com a função de cada pessoa.","154":"Consigo criar documentos, registar pagamentos e emitir recibos?","155":"Sim. O módulo associa os documentos à ordem de serviço, permite acompanhar o pagamento e emitir o respetivo recibo diretamente no sistema.","156":"O sistema substitui um programa de faturação certificado?","157":"A utilização fiscal depende da configuração do sistema e dos requisitos legais aplicáveis à oficina. Na demonstração confirmamos o enquadramento e as integrações necessárias antes da entrada em produção.","158":" Teste gratuito de 5 dias","159":"Use o sistema na sua oficina antes de decidir.","160":"Preencha o formulário. Entramos em contacto para preparar a conta e enviar o acesso ao teste de cinco dias.","162":" Recebemos o pedido","164":" Preparamos e enviamos o acesso","166":" Utiliza o sistema durante 5 dias","167":"Prefere e-mail?","171":"Pedir acesso por 5 dias","172":"Normalmente respondemos em 1 dia útil.","173":"Nome*","174":"Oficina*","175":"E-mail*","176":"Telefone*","177":"Como gere a oficina hoje?\n            ","178":"Papel e mensagens","179":"Folhas de cálculo","180":"Outro software","181":"Estou a começar","182":"Veículos atendidos por mês\n            ","183":"Até 30","186":"Mais de 150","187":"Principal dificuldade","188":"Li e aceito a ","189":"Política de Privacidade","190":". Os dados serão usados para responder ao pedido e preparar o acesso de teste.","191":"Pedir acesso por 5 dias ","194":"Software e soluções digitais para empresas.","196":"Recursos","197":"Plano","198":"Sobre","199":"Teste de 5 dias","200":"Privacidade","201":"Cookies","203":"© 2026 Lumisland","204":"Portugal","205":"Lumisland Oficina — gestão operacional para oficinas.","206":"Testar pelo WhatsApp"},"attrs":{"0":{"content":"Teste durante 5 dias o software de gestão para oficinas automóvel. Ordens de serviço, clientes, veículos, agenda, stock, documentos, pagamentos e relatórios num único sistema."},"1":{"content":"Lumisland Oficina | Software de gestão para oficinas"},"2":{"content":"Teste durante 5 dias o software de gestão para oficinas automóvel. Ordens de serviço, clientes, veículos, agenda, stock, documentos, pagamentos e relatórios num único sistema."},"3":{"content":"Lumisland Oficina | Software de gestão para oficinas"},"4":{"content":"Teste durante 5 dias o software de gestão para oficinas automóvel. Ordens de serviço, clientes, veículos, agenda, stock, documentos, pagamentos e relatórios num único sistema."},"5":{"aria-label":"Lumisland, página inicial"},"6":{"aria-label":"Abrir menu"},"7":{"aria-label":"Navegação principal"},"8":{"aria-label":"Condições do produto"},"9":{"aria-label":"Pré-visualização do dashboard Lumisland Oficina com ordens de serviço, faturação, pagamentos e agenda"},"10":{"aria-label":"Serviços e documentos"},"11":{"aria-label":"Agenda de hoje"},"12":{"aria-label":"Fluxo coberto pelo sistema"},"13":{"alt":"Mecânico e responsável de oficina a acompanhar o trabalho com apoio digital"},"14":{"placeholder":"O seu nome"},"15":{"placeholder":"Nome da oficina"},"18":{"aria-label":"Lumisland, página inicial"},"19":{"aria-label":"Pedir teste de 5 dias pelo WhatsApp","title":"Pedir teste de 5 dias pelo WhatsApp"}}}</script>
+</head>
+<body class="solution-page oficina-page">
+  <a class="skip-link" href="#conteudo">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/es/" class="brand" aria-label="Lumisland, página principal">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="8" y="43" width="39" height="9" rx="2" fill="#F0B35B"></rect>
+          <path d="M16 43h12V19l-6-9-6 9v24Z" fill="#42D5C4"></path>
+          <circle cx="22" cy="8" r="3" fill="#F0B35B"></circle>
+          <path d="M30 43h16l7 9H30v-9Z" fill="#E9EEF2"></path>
+        </svg>
+        <span class="brand-word">Lumisland</span>
+        <span class="product-brand">Oficina</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+        <details class="nav-dropdown">
+          <summary>Soluciones <span aria-hidden="true">⌄</span></summary>
+          <div class="nav-dropdown-menu">
+            <a href="/es/aurea/"><strong>Belleza y bienestar</strong><small>Reservas y gestión de citas</small></a>
+            <a href="/es/oficina/" aria-current="page"><strong>Talleres mecánicos</strong><small>Software de gestión de talleres</small></a>
+            <a href="/es/tvde/"><strong>Flotas VTC</strong><small>Panel de ingresos, gastos y pagos</small></a>
+            <a href="/es/criacao-de-sites/"><strong>Creación de sitio web</strong><small>Webs profesionales para empresas</small></a>
+          </div>
+        </details>
+        <a href="#recursos">Funciones</a>
+        <a href="#funcionamento">Cómo funciona</a>
+        <a href="#plano">Plan</a>
+        <a href="#perguntas">Preguntas</a>
+        <a href="/es/sobre/">Quiénes somos</a>
+        <a class="nav-cta" href="https://oficina.lumisland.pt/registo">Prueba 5 días <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="workshop-hero">
+      <div class="workshop-glow workshop-glow-one" aria-hidden="true"></div>
+      <div class="workshop-glow workshop-glow-two" aria-hidden="true"></div>
+      <div class="container workshop-hero-grid">
+        <div class="workshop-hero-copy">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Software de gestión para talleres de automoción</p>
+          <h1>Menos papeleo.<br>Más control sobre <span>cada trabajo.</span></h1>
+          <p class="workshop-lead">Realice un seguimiento de las órdenes de trabajo, los clientes, los vehículos, la programación, el stock, los documentos y el equipo en un único sistema, desde la entrada del vehículo hasta el pago y la recepción.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://oficina.lumisland.pt/registo">Pruébalo gratis durante 5 días <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#recursos">Mira lo que incluye</a>
+          </div>
+          <div class="workshop-price-note">
+            <strong>Desde 50€<small>/mes por taller</small></strong>
+            <span>Un plan adaptado<br>al tamaño y necesidades de la operación</span>
+          </div>
+          <ul class="hero-trust" aria-label="Condiciones del producto">
+            <li>Prueba gratuita de 5 días</li>
+            <li>Configuración asistida</li>
+            <li>Acceso online en ordenador y teléfono móvil</li>
+          </ul>
+        </div>
+
+        <div class="solution-stage"><div class="stage-heading"><strong>Oficina</strong><span>Gestión conectada.<br>De principio a fin.</span></div><div class="product-preview" role="img" aria-label="Vista previa del panel de taller Lumisland con órdenes de trabajo, facturación, pagos y cronograma">
+          <div class="preview-browser">
+            <span></span><span></span><span></span>
+            <small>oficina.lumisland.pt</small>
+          </div>
+          <div class="preview-shell">
+            <div class="preview-side">
+              <div class="preview-logo">DE</div>
+              <i class="active"></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="preview-main">
+              <div class="preview-head">
+                <div><small>Descripción general</small><strong>Buenos días, Oficina Central</strong></div>
+                <span>+ Nuevo sistema operativo</span>
+              </div>
+              <div class="preview-metrics">
+                <article><small>Órdenes en curso</small><strong>12</strong><em>3 en espera de aprobación</em></article>
+                <article><small>Facturado este mes</small><strong>18 420€</strong><em>14 documentos emitidos</em></article>
+                <article><small>Pendiente de cobro</small><strong>2 180€</strong><em>5 pagos pendientes</em></article>
+              </div>
+              <div class="preview-content">
+                <section aria-label="Servicios y documentos">
+                  <div class="preview-title"><strong>Servicios y documentos</strong><span>Ver todo</span></div>
+                  <div class="service-demo">
+                    <b>OS-1048</b><span>RENAULT ZOE · 00-AA-00</span><em class="status-blue">Bajo diagnóstico</em>
+                  </div>
+                  <div class="service-demo">
+                    <b>FT-2026/148</b><span>PEUGEOT 208 · 11-BB-11</span><em class="status-amber">Pago</em>
+                  </div>
+                  <div class="service-demo">
+                    <b>RC-2026/093</b><span>TOYOTA YARIS · 22-CC-22</span><em class="status-green">Recibo emitido</em>
+                  </div>
+                </section>
+                <aside aria-label="Agenda de hoy">
+                  <div class="preview-title"><strong>Hoy</strong><span>26 de julio.</span></div>
+                  <div class="agenda-demo"><time>09:00</time><span>Revisión completa<small>Renault Clio</small></span></div>
+                  <div class="agenda-demo"><time>11:30</time><span>Diagnóstico<small>BMW Serie 1</small></span></div>
+                  <div class="agenda-demo"><time>15:00</time><span>Entrega y recepción<small>Peugeot 208</small></span></div>
+                </aside>
+              </div>
+            </div>
+          </div>
+          <div class="preview-floating preview-floating-left"><span>✓</span><div><strong>Historia completa</strong><small>Cliente, vehículo, SO y documentos</small></div></div>
+          <div class="preview-floating preview-floating-right"><span>€</span><div><strong>Documentos y pagos</strong><small>Notas y recibos asociados al SO</small></div></div>
+        </div><div class="stage-caption"><span>La operación, en un solo lugar.</span><b aria-hidden="true">↗</b></div></div>
+      </div>
+    </section>
+
+    <section class="workshop-signal" aria-label="Caudal cubierto por el sistema">
+      <div class="container">
+        <span>Entrada de vehículos</span><i>→</i><span>Diagnóstico</span><i>→</i><span>Presupuesto</span><i>→</i><span>Ejecución</span><i>→</i><span>Pago y recibo</span>
+      </div>
+    </section>
+
+    <section class="workshop-story" aria-labelledby="story-title">
+      <img src="/assets/images/oficina-equipa-digital.webp" alt="Mecánico y jefe de taller monitoreando trabajos con soporte digital" width="1792" height="896" loading="lazy">
+      <div class="container workshop-story-copy">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Todos conectados</p>
+        <h2 id="story-title">Del taller a la pantalla.<br>Sin perder el ritmo.</h2>
+      </div>
+    </section>
+
+    <section id="recursos" class="section workshop-features">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> En un solo sistema</p>
+            <h2>Lo esencial para la gestión de las operaciones diarias.</h2>
+          </div>
+          <p>Ver el estado del taller de un vistazo.</p>
+        </div>
+        <div class="workshop-feature-grid">
+          <article class="workshop-feature feature-highlight">
+            <span class="feature-number">01</span>
+            <h3>Órdenes de servicio</h3>
+            <div class="mini-flow"><span>Recibido</span><i></i><span>Presupuesto</span><i></i><span>Ejecución</span></div>
+          </article>
+          <article class="workshop-feature">
+            <span class="feature-number">02</span>
+            <h3>Clientes, vehículos y agenda</h3>
+            <div class="feature-visual feature-visual-calendar" aria-hidden="true"><b>Hoy</b><span>09:00</span><i></i><span>11:30</span><i></i><span>15:00</span></div>
+          </article>
+          <article class="workshop-feature">
+            <span class="feature-number">03</span>
+            <h3>Stock y proveedores</h3>
+            <div class="feature-visual feature-visual-stock" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+          <article class="workshop-feature feature-highlight">
+            <span class="feature-number">04</span>
+            <h3>Documentos y pagos</h3>
+            <div class="mini-flow"><span>Documento</span><i></i><span>Pago</span><i></i><span>Recibo</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="funcionamento" class="section workshop-process">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> Operación</p>
+            <h2>Empezar juntos. Decide con el sistema por delante.</h2>
+          </div>
+          <p>5 días para probarlo con seguimiento.</p>
+        </div>
+        <div class="onboarding-grid">
+          <article><span>01</span><div class="step-icon" aria-hidden="true">↗</div><h3>Solicitar acceso</h3></article>
+          <article><span>02</span><div class="step-icon" aria-hidden="true">5</div><h3>Prueba en el taller</h3></article>
+          <article><span>03</span><div class="step-icon" aria-hidden="true">✓</div><h3>Decide con confianza</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="plano" class="section founder-section">
+      <div class="container founder-grid">
+        <div class="founder-copy">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Planos Taller Lumisland</p>
+          <h2>Un precio sencillo para empezar.</h2>
+          <p>Planos adaptados al tamaño del taller, número de usuarios y necesidades operativas.</p>
+          <p class="founder-note">La migración de datos, las integraciones externas y las personalizaciones se evalúan por separado antes de cualquier compromiso.</p>
+        </div>
+        <article class="price-card">
+          <span class="price-label">Desde</span>
+          <div class="price"><strong>50€</strong><span>/ mes</span></div>
+          <ul>
+            <li>Acceso al sistema en línea</li>
+            <li>Órdenes de servicio, clientes y vehículos</li>
+            <li>Horario, stock, proveedores y lista de precios</li>
+            <li>Documentos, pagos y recibos</li>
+            <li>Usuarios, permisos e informes</li>
+            <li>Configuración inicial asistida</li>
+          </ul>
+          <a class="button button-primary" href="https://oficina.lumisland.pt/registo">Iniciar prueba de 5 días <span aria-hidden="true">↗</span></a>
+          <small>La prueba de 5 días no requiere pago.</small>
+        </article>
+      </div>
+    </section>
+
+    <section id="perguntas" class="section faq-section">
+      <div class="container faq-grid">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> Preguntas frecuentes</p>
+          <h2>Antes de cambiar tu rutina, pregunta cualquier duda.</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>¿Necesito instalar algo?</summary>
+            <p>No. El sistema funciona online a través del navegador y se adapta a ordenadores, tablets y teléfonos móviles.</p>
+          </details>
+          <details>
+            <summary>¿Cómo funciona la prueba de 5 días?</summary>
+            <p>Luego de la solicitud preparamos el acceso y enviamos las credenciales. Durante cinco días podrás utilizar el sistema online y aclarar cualquier duda con nosotros.</p>
+          </details>
+          <details>
+            <summary>¿El plan incluye personalizaciones?</summary>
+            <p>El plan incluye el producto existente y la configuración base. Las funcionalidades exclusivas, migraciones e integraciones se analizan y presupuestan por separado.</p>
+          </details>
+          <details>
+            <summary>¿Puedo controlar el acceso del equipo?</summary>
+            <p>Sí. El sistema incluye usuarios y permisos para limitar acciones según el rol de cada persona.</p>
+          </details>
+          <details>
+            <summary>¿Puedo crear documentos, registrar pagos y emitir recibos?</summary>
+            <p>Sí. El módulo asocia documentos a la orden de servicio, permite realizar el seguimiento del pago y emitir el recibo respectivo directamente en el sistema.</p>
+          </details>
+          <details>
+            <summary>¿El sistema reemplaza un programa de facturación certificado?</summary>
+            <p>El uso fiscal depende de la configuración del sistema y de los requisitos legales aplicables al taller. En la demostración confirmamos el marco y las integraciones necesarias antes de pasar a producción.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact-section workshop-contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> Prueba gratuita de 5 días</p>
+          <h2>Utiliza el sistema en tu taller antes de decidirte.</h2>
+          <p>Rellena el formulario. Nos pondremos en contacto para preparar la cuenta y enviarte el acceso a la prueba de cinco días.</p>
+          <div class="demo-steps">
+            <span><b>1</b> Recibimos el pedido</span>
+            <span><b>2</b> Preparamos y enviamos acceso</span>
+            <span><b>3</b> Usar el sistema por 5 días</span>
+          </div>
+          <div class="contact-email"><span>¿Prefieres correo electrónico?</span><a href="mailto:contacto@lumisland.pt">contacto@lumisland.pt <span aria-hidden="true">↗</span></a></div>
+        </div>
+
+        <form class="contact-form" id="contact-form" action="https://formsubmit.co/contacto@lumisland.pt" method="POST">
+          <input type="hidden" name="_subject" value="Pedido de teste de 5 dias | Lumisland Oficina">
+          <input type="hidden" name="_next" value="https://lumisland.pt/es/obrigado.html">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" id="produto" name="produto" value="Lumisland Oficina — teste de 5 dias">
+          <input type="text" name="_honey" class="hidden-field" aria-hidden="true" tabindex="-1" autocomplete="off">
+          <div class="form-heading"><span>01</span><strong>Solicitar acceso por 5 días</strong><small>Normalmente respondemos en 1 día laborable.</small></div>
+          <label>Nombre*<input type="text" id="nome" name="nome" autocomplete="name" required placeholder="Tu nombre"></label>
+          <label>Taller*<input type="text" id="empresa" name="oficina" autocomplete="organization" required placeholder="Nombre del taller"></label>
+          <label>Correo electrónico*<input type="email" id="email" name="email" autocomplete="email" required placeholder="nome@oficina.pt"></label>
+          <label>Teléfono*<input type="tel" id="telefone" name="telefone" autocomplete="tel" required placeholder="+351 900 000 000"></label>
+          <label>¿Cómo llevas el taller hoy?
+            <select name="gestao_atual">
+              <option value="Papel e mensagens">Papel y mensajes</option>
+              <option value="Folhas de cálculo">Hojas de cálculo</option>
+              <option value="Outro software">Otro software</option>
+              <option value="Estou a começar">estoy empezando</option>
+            </select>
+          </label>
+          <label>Vehículos atendidos por mes
+            <select name="volume_mensal">
+              <option value="Até 30">Hasta 30</option>
+              <option value="31 a 80">31 a 80</option>
+              <option value="81 a 150">81 a 150</option>
+              <option value="Mais de 150">Más de 150</option>
+            </select>
+          </label>
+          <label class="form-full">Dificultad principal<textarea id="mensagem" name="mensagem" rows="4" placeholder="O que mais precisa de organizar ou controlar na oficina?"></textarea></label>
+          <label class="form-consent form-full">
+            <input type="checkbox" name="privacidade" value="Aceito a política de privacidade" required>
+            <span>He leído y acepto el <a href="/es/privacidade.html" target="_blank" rel="noopener">Política de Privacidad</a>. Los datos se utilizarán para responder a la solicitud y preparar el acceso a la prueba.</span>
+          </label>
+          <button class="button button-primary form-full" type="submit">Solicitar acceso por 5 días <span aria-hidden="true">↗</span></button>
+          <p class="form-status form-full" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a href="/es/" class="brand footer-brand" aria-label="Lumisland, página principal">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="43" width="39" height="9" rx="2" fill="#F0B35B"></rect><path d="M16 43h12V19l-6-9-6 9v24Z" fill="#42D5C4"></path><circle cx="22" cy="8" r="3" fill="#F0B35B"></circle><path d="M30 43h16l7 9H30v-9Z" fill="#E9EEF2"></path></svg>
+        <span class="brand-word">Lumisland</span>
+      </a>
+      <p>Software y soluciones digitales para empresas.</p>
+      <div class="footer-links"><a href="/es/">Lumisland</a><a href="#recursos">Funciones</a><a href="#plano">Plan</a><a href="/es/sobre/">Quiénes somos</a><a href="https://oficina.lumisland.pt/registo">Prueba de 5 días</a><a href="/es/privacidade.html">Privacidad</a><a href="/es/cookies.html">Galletas</a><a href="/es/aviso-legal.html">Aviso legal</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Lumislandia</span><span>portugal</span><span>Taller Lumisland — gestión operativa de talleres.</span></div>
+  </footer>
+
+  <a class="whatsapp-floating" href="https://wa.me/351926741263?text=Hola%2C+encontr%C3%A9+la+p%C3%A1gina+del+Taller+Lumisland+y+quiero+probar+el+sistema+por+5+d%C3%ADas." target="_blank" rel="noopener noreferrer" aria-label="Solicita prueba de 5 días vía WhatsApp" title="Solicita prueba de 5 días vía WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M19.11 17.21c-.28-.14-1.63-.8-1.88-.89-.25-.09-.43-.14-.61.14-.18.27-.7.89-.86 1.07-.16.18-.32.2-.59.07-.28-.14-1.16-.43-2.21-1.36-.82-.73-1.37-1.63-1.53-1.91-.16-.27-.02-.42.12-.56.12-.12.28-.32.41-.48.14-.16.18-.27.28-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.48-.84-2.03-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.29 0 1.35.98 2.65 1.12 2.83.14.18 1.93 2.95 4.68 4.14.65.28 1.16.45 1.56.57.66.21 1.25.18 1.72.11.53-.08 1.63-.67 1.86-1.31.23-.64.23-1.19.16-1.31-.07-.11-.25-.18-.53-.31Z"></path>
+      <path fill="currentColor" d="M16.03 3C8.84 3 3 8.78 3 15.91c0 2.28.6 4.5 1.74 6.45L3 29l6.82-1.78a13.11 13.11 0 0 0 6.2 1.57h.01C23.22 28.79 29 23 29 15.91 29 8.78 23.22 3 16.03 3Zm0 23.61h-.01a10.9 10.9 0 0 1-5.56-1.52l-.4-.23-4.05 1.06 1.08-3.93-.26-.41a10.67 10.67 0 0 1-1.65-5.67c0-5.92 4.87-10.74 10.86-10.74 5.98 0 10.84 4.82 10.84 10.74 0 5.92-4.86 10.7-10.85 10.7Z"></path>
+    </svg>
+    <span class="whatsapp-floating-text">Prueba vía WhatsApp</span>
+  </a>
+
+  <script src="/js/app.js?v=20261014-1" defer></script>
+<!-- languages:start -->
+<nav class="container locale-links" aria-label="Idioma" translate="no"><a href="/oficina/" hreflang="pt" lang="pt-PT" data-locale-link="pt-PT">Português</a><a href="/en/oficina/" hreflang="en" lang="en-GB" data-locale-link="en-GB">English</a><a href="/es/oficina/" hreflang="es" lang="es-ES" data-locale-link="es-ES">Español</a><a href="/fr/oficina/" hreflang="fr" lang="fr-FR" data-locale-link="fr-FR">Français</a><a href="/de/oficina/" hreflang="de" lang="de-DE" data-locale-link="de-DE">Deutsch</a><a href="/it/oficina/" hreflang="it" lang="it-IT" data-locale-link="it-IT">Italiano</a></nav>
+<!-- languages:end -->
+</body>
+</html>

@@ -37,7 +37,53 @@ A identidade partilhada está em `css/premium.css`, documentada em `DESIGN.md`.
 - `robots.txt` e `sitemap.xml` — SEO básico
 - `_headers` — cabeçalhos de segurança e cache para Cloudflare Pages
 
-## Publicação no Cloudflare Pages
+## SEO, idiomas e publicação
+
+Produção atual: GitHub Pages, branch `main`, raiz `/`, domínio `lumisland.pt`.
+O site continua estático, sem framework nem novas dependências em runtime.
+Os novos testes em `.github/workflows/quality.yml` correm após push e em PRs;
+não substituem a validação anterior ao push nem bloqueiam o deploy Pages legado.
+
+Editar as 11 páginas portuguesas e `locales/*.json`, depois executar:
+
+```powershell
+python scripts/build_seo.py
+python scripts/check_seo.py
+python scripts/check_i18n.py
+python scripts/check_site.py
+node --test scripts/motion.test.mjs
+```
+
+`en/`, `es/`, `fr/`, `de/` e `it/` são saídas geradas: não editar diretamente.
+Há 66 HTML públicos e 54 URLs indexáveis; 404 e obrigado ficam fora do sitemap.
+O gerador atualiza os metadados PT, o JSON-LD, os links de idioma e o sitemap.
+`python scripts/build_seo.py --check` falha se alguma saída estiver desatualizada.
+As traduções já estão no HTML, incluindo quando JavaScript está desativado.
+Cada URL determina o idioma inicial; o seletor mantém o formulário em memória e
+atualiza URL, canonical, JSON-LD e navegação. Não guarda campos pessoais no storage.
+Os preços continuam a ser os publicados nas páginas de produto; confirmar sempre
+qualquer mudança de preço também em `scripts/build_seo.py`.
+
+Testes DOM (ferramenta de desenvolvimento isolada, não publicada no site):
+
+```powershell
+$env:LUMISLAND_TEST_MODULES = Join-Path $env:TEMP 'lumisland-test-tools'
+npm install --prefix $env:LUMISLAND_TEST_MODULES jsdom@30.1.2 --no-audit --no-fund
+node --test scripts/seo.test.cjs
+```
+
+O sitemap público é `https://lumisland.pt/sitemap.xml`. Enviar esse endereço nas
+propriedades verificadas do Google Search Console e Bing Webmaster Tools e rever
+indexação/Core Web Vitals. Não existem credenciais dessas propriedades no projeto;
+os testes locais não provam indexação ou posicionamento. O `robots.txt` permite
+rastreio sem exigir ficheiros específicos de IA. Não se promete citação em IA.
+
+Após o deploy Pages terminar, `python scripts/check_live.py` compara os 66 HTML,
+sitemap, robots e assets alterados com a versão local, e confirma 404 para uma
+rota inexistente e os dois retratos removidos. Para a prévia usar
+`python scripts/check_live.py --origin http://127.0.0.1:4174`.
+
+## Configuração alternativa no Cloudflare Pages
 
 - Framework preset: `None`
 - Build command: deixar vazio

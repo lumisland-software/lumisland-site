@@ -141,6 +141,8 @@ function updateConsentBannerCopy(banner) {
   banner.querySelector('[data-consent-title]').textContent = copy.title;
   banner.querySelector('[data-consent-description]').textContent = copy.description;
   banner.querySelector('[data-consent-learn-more]').textContent = copy.learnMore;
+  const prefix = consentLocale() === 'pt' ? '' : '/' + consentLocale();
+  banner.querySelector('[data-consent-learn-more]').setAttribute('href', prefix + '/cookies.html');
   banner.querySelector('[data-consent="rejected"]').textContent = copy.reject;
   banner.querySelector('[data-consent="accepted"]').textContent = copy.accept;
 }

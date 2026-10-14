@@ -155,3 +155,61 @@ Não se afirma uma auditoria completa WCAG nem teste de entrega externa de e-mai
 - check_site.py, check_i18n.py (916 textos ativos) e sintaxe dos três scripts passam.
 - Auditor estrito mantém as mesmas 16 ocorrências conhecidas; nenhuma nova.
 - Prévia local revista no browser em desktop e 390px, sem overflow ou imagens partidas.
+
+## Movimento premium — 14/10/2026
+
+- Referência bloqueada: design system atual + Refero Motion, Craft Details e
+  Anti-AI-Slop. Sem MCP Refero disponível. Spell UI avaliado no catálogo oficial;
+  não instalado por exigir React/Tailwind num site estático. Sem dependências novas.
+- `js/motion.js` substitui o proprietário antigo de reveal/tilt/header em app.js.
+  `css/motion.css` acrescenta luz nas prévias, profundidade controlada pelo ponteiro,
+  progresso de leitura, feedback nos controlos e entradas finitas. Conteúdo legal
+  não recebe entradas animadas. Nenhum texto, destino, preço ou imagem foi alterado.
+- check_site.py e check_i18n.py passam: 12 HTML, 11 páginas públicas, 916 textos por
+  catálogo. Contratos dos formulários e conteúdo legal preservados contra HEAD.
+- Sintaxe dos quatro scripts passa. Sete testes Node/VM passam: fallback sem
+  IntersectionObserver, exclusão de conteúdo legal, consolidação de eventos de
+  ponteiro, saída antes do frame, toque, preferência dinâmica por movimento reduzido,
+  foco/idioma, progresso e documento oculto, navegação e restauração da página.
+  São testes de comportamento com DOM simulado; não substituem execução num browser.
+- Servidor local confirma as 11 rotas e carregamento único dos dois assets novos.
+  Auditor estrito mantém as mesmas 16 ocorrências conhecidas (não é um audit limpo).
+- Validação visual pendente: CUA devolveu inventário vazio e nenhum browser IAB ou
+  Chrome disponível. Abrir a prévia a 1440px e 390px, testar ponteiro nas quatro
+  soluções, teclado, FAQ, seis idiomas, no-JS e reduced motion antes de publicar.
+- Produção ainda não atualizada nesta etapa. Prévia: http://127.0.0.1:4174/.
+
+## SEO/GEO e publicação multilingue — 14/10/2026
+
+- Autorização: “Pode fazer o que acha que deve fazer”, após a auditoria SEO/GEO;
+  mantém-se o pedido anterior de aplicar a reformulação em produção.
+- Preflight: `main` e `origin/main` em c135217; um único worktree; zero PRs/issues
+  abertas. As alterações locais de movimento pertencem à mesma reformulação.
+- `scripts/build_seo.py` mantém as fontes PT e gera 55 HTML adicionais. Cada idioma
+  tem URL própria, texto inicial traduzido, canonical próprio, hreflang recíproco
+  e x-default PT. O sitemap contém 54 URLs; obrigado e 404 continuam noindex.
+- Links de idiomas disponíveis sem JavaScript. O seletor melhora a experiência
+  atualizando o conteúdo e a URL sem recriar os campos. Nada do formulário é
+  guardado em localStorage/sessionStorage. Preferências antigas não sobrepõem a URL.
+- JSON-LD identifica Organization, WebSite, WebPage/AboutPage, SoftwareApplication,
+  Service e BreadcrumbList. Entidades e fornecedor usam identificadores estáveis.
+  Preços mensais publicados mantidos (Áurea 15 EUR, Oficina desde 50 EUR); sem
+  classificações inventadas nem promessa de resultados enriquecidos. Sobre e TVDE
+  recebem imagens de partilha existentes. A fotografia pessoal continua removida.
+- Verificações: 67 HTML com links/assets válidos; 66 páginas públicas; 908 textos
+  ativos por catálogo. A redução de 916 para 908 corresponde à consolidação dos
+  metadados sociais, não à remoção de conteúdo visível. Texto legal PT e contratos
+  dos formulários preservados; `_next` localizado apenas nas variantes traduzidas.
+- Cinco suites jsdom 30.1.2 passaram: todos os 66 HTML e mudanças de idioma com
+  comparação exata de texto/atributos/links/metadados, campos e erros dinâmicos,
+  query/hash e histórico, falha/recuperação de carregamento, concorrência de
+  seleções e cookies. São testes DOM, não inspeção visual num navegador.
+- Os sete testes de movimento continuam a passar. Sintaxe dos cinco scripts,
+  regeneração idempotente, schemas, reciprocidade hreflang e diff whitespace passam.
+- Limitações: CUA sem browsers; criação de IAB devolve indisponível. Não foi feita
+  nova inspeção visual nem medição Lighthouse/CrUX. Não há acesso confirmado a
+  Search Console/Bing; indexação e citações em IA não foram comprovadas.
+- Workflow Site quality adicionado para regressões futuras; o deploy Pages legado
+  continua existente e exige executar as verificações antes de publicar.
+- `check_live.py` passou na prévia: 73 respostas com conteúdo exatamente igual aos
+  ficheiros locais, incluindo os 66 HTML. Página inexistente e dois retratos: 404.

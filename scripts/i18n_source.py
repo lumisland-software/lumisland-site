@@ -62,7 +62,10 @@ class Copy(HTMLParser):
         if not self.stack or not self.stack[-1][1]: self.add(value)
 
 def pages():
-    return sorted(p for p in ROOT.rglob('*.html') if '.git' not in p.parts and p.name != 'admin.html')
+    # Localized HTML is generated from these Portuguese sources, never re-inventoried.
+    return sorted(p for p in ROOT.rglob('*.html') if '.git' not in p.parts
+                  and p.relative_to(ROOT).parts[0] not in ('en', 'es', 'fr', 'de', 'it')
+                  and p.name != 'admin.html')
 
 def inventory():
     result = set(DYNAMIC_COPY)

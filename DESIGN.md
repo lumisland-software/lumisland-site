@@ -48,8 +48,10 @@ site is deliberately quiet, readable and grounded in existing products.
 
 - Brand/marketing site, not an authenticated application. Portuguese businesses
   choosing a website, bespoke software or operational automation.
-- Portuguese (Portugal) is the source language. All eleven public pages share
-  Portuguese, English, Spanish, French, German and Italian through `js/i18n.js`.
+- Portuguese (Portugal) is the source language. All eleven public pages have
+  static Portuguese, English, Spanish, French, German and Italian versions.
+  `scripts/build_seo.py` owns generated locale routes and metadata; `js/i18n.js`
+  enhances switching without clearing form fields. The URL owns initial locale.
 - Evidence: existing service pages, product links, founder biography and README.
 - Primary visitor journey: understand the expertise, explore a product, contact.
 - No invented clients, testimonials, awards, growth metrics or experience claims.
@@ -190,6 +192,38 @@ message. Native popup rendering remains owned by the platform.
 client booking page with service/date/time selection, and explains how clients'
 online bookings connect to the team's calendar. The homepage product tile uses
 the same wording. The preview is a labelled illustration, not a booking form.
+
+## Motion refinement — 14 October 2026
+
+Build target: the existing Lumisland gallery and solution pages. Direct build;
+preserve canvas, type, product accent roles, layout, pricing, all six languages,
+the original sculpture and text-only founder presentation.
+
+Reference lock: DESIGN.md is the primary visual reference. Refero live MCP is not
+available; research uses its bundled Motion & Micro-interactions Guide (feedback,
+continuity, hierarchy), Craft Details Guide (focus, touch, performance) and
+Anti-AI-Slop Guide (purposeful effects, no extra cards or substitute imagery).
+The official Spell UI registry/docs were reviewed on 2026-10-14. Tilt Card and
+Slide Up Text are relevant patterns, but React/Tailwind integration conflicts with
+this static site's no-framework contract. No Spell code or dependencies are added.
+
+| Decision | Source | Role and implementation |
+| --- | --- | --- |
+| Preserve Outfit/DM Sans, cool canvas, cobalt/plum/green | Existing design system + user constraint | Product identity remains unchanged |
+| Short staggered entrances | Refero Motion, hierarchy | Titles and existing previews enter once; no splitting translated text |
+| Directional light and restrained depth | Existing product-gallery media role + Refero Motion feedback | Existing previews only; fine pointer; no form movement |
+| Reading progress and header depth | Refero Motion continuity | A decorative 2px rule tracks document position; no scroll hijacking |
+| Button highlight and link underline | Refero Motion micro feedback + Craft Details focus | Native semantics; keyboard equivalent; no hit-target movement |
+| Static reduced-motion and touch behavior | Refero Motion §6 + Craft Details touch/performance | Cancel active effects when preferences change; all content visible without JS |
+
+Runtime owner: `js/motion.js` and `css/motion.css`. They replace the old reveal/tilt
+block in app.js; forms/navigation stay in app.js and the sculpture retains its
+own pause button. Tokens: 120ms feedback, 220ms state changes, 480ms entrances,
+8–16px entrance distance, maximum 1.5deg preview tilt, capped 140ms stagger.
+No ambient animation loops are added. Pointer work uses one requestAnimationFrame
+per event burst, stops on leave/scroll/hidden documents, and creates no text or
+translation mutations. Legal content has no reveal effects; shared navigation,
+focus treatment and reading progress still apply.
 
 ## Do's and Don'ts
 

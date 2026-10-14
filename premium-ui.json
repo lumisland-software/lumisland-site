@@ -8,8 +8,10 @@
   },
   "commands": {
     "static": "python scripts/check_site.py",
-    "javascript": "node --check js/app.js && node --check js/sculpture.js && node --check js/i18n.js",
-    "localization": "python scripts/check_i18n.py"
+    "javascript": "node --check js/app.js && node --check js/sculpture.js && node --check js/i18n.js && node --check js/motion.js",
+    "localization": "python scripts/check_i18n.py",
+    "motion": "node --test scripts/motion.test.mjs",
+    "seo": "python scripts/check_seo.py"
   },
   "notes": [
     "Marketing site: no application CRUD contracts apply.",
