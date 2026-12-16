@@ -9,48 +9,42 @@ const LEAD_RECORDED_KEY = 'lumisland_lead_recorded';
 const CONSENT_COPY = {
   pt: {
     label: 'Preferências de cookies',
-    title: 'Cookies e medição',
-    description: 'Usamos Google Ads e Meta Pixel para medir contactos e melhorar campanhas. A medição só é carregada depois da sua aceitação.',
+    description: 'Com a sua autorização, usamos cookies do Google Ads e do Meta Pixel para medir contactos.',
     learnMore: 'Saber mais',
     reject: 'Recusar',
     accept: 'Aceitar',
   },
   en: {
     label: 'Cookie preferences',
-    title: 'Cookies and measurement',
-    description: 'We use Google Ads and Meta Pixel to measure enquiries and improve campaigns. Measurement only loads after you give consent.',
+    description: 'With your permission, we use Google Ads and Meta Pixel cookies to measure enquiries.',
     learnMore: 'Learn more',
     reject: 'Reject',
     accept: 'Accept',
   },
   es: {
     label: 'Preferencias de cookies',
-    title: 'Cookies y medición',
-    description: 'Utilizamos Google Ads y Meta Pixel para medir contactos y mejorar las campañas. La medición solo se carga después de que dé su consentimiento.',
+    description: 'Con tu permiso, usamos cookies de Google Ads y Meta Pixel para medir contactos.',
     learnMore: 'Más información',
     reject: 'Rechazar',
     accept: 'Aceptar',
   },
   fr: {
     label: 'Préférences relatives aux cookies',
-    title: 'Cookies et mesure',
-    description: 'Nous utilisons Google Ads et Meta Pixel pour mesurer les demandes et améliorer les campagnes. La mesure ne se charge qu’après votre consentement.',
+    description: 'Avec votre accord, nous utilisons les cookies Google Ads et Meta Pixel pour mesurer les demandes.',
     learnMore: 'En savoir plus',
     reject: 'Refuser',
     accept: 'Accepter',
   },
   de: {
     label: 'Cookie-Einstellungen',
-    title: 'Cookies und Erfolgsmessung',
-    description: 'Wir verwenden Google Ads und Meta Pixel, um Anfragen zu messen und Kampagnen zu verbessern. Die Messung wird erst nach Ihrer Einwilligung geladen.',
+    description: 'Mit Ihrer Zustimmung messen wir Anfragen mit Cookies von Google Ads und Meta Pixel.',
     learnMore: 'Mehr erfahren',
     reject: 'Ablehnen',
     accept: 'Akzeptieren',
   },
   it: {
     label: 'Preferenze sui cookie',
-    title: 'Cookie e misurazione',
-    description: 'Utilizziamo Google Ads e Meta Pixel per misurare i contatti e migliorare le campagne. La misurazione viene caricata solo dopo il consenso.',
+    description: 'Con il tuo consenso usiamo i cookie di Google Ads e Meta Pixel per misurare le richieste.',
     learnMore: 'Scopri di più',
     reject: 'Rifiuta',
     accept: 'Accetta',
@@ -138,7 +132,6 @@ function consentLocale() {
 function updateConsentBannerCopy(banner) {
   const copy = CONSENT_COPY[consentLocale()];
   banner.setAttribute('aria-label', copy.label);
-  banner.querySelector('[data-consent-title]').textContent = copy.title;
   banner.querySelector('[data-consent-description]').textContent = copy.description;
   banner.querySelector('[data-consent-learn-more]').textContent = copy.learnMore;
   const prefix = consentLocale() === 'pt' ? '' : '/' + consentLocale();
@@ -153,7 +146,6 @@ function buildConsentBanner() {
   banner.className = 'cookie-banner';
   banner.innerHTML = `
     <div>
-      <strong data-consent-title></strong>
       <p data-consent-description></p>
       <a href="/cookies.html" data-consent-learn-more></a>
     </div>
@@ -177,6 +169,18 @@ function buildConsentBanner() {
     });
   });
   document.body.appendChild(banner);
+  // Reserve enough room for both the translated message and the scene controls.
+  if ('ResizeObserver' in window) {
+    const size = new ResizeObserver(() => {
+      if (!banner.isConnected) {
+        size.disconnect();
+        document.documentElement.style.removeProperty('--consent-space');
+        return;
+      }
+      document.documentElement.style.setProperty('--consent-space', banner.offsetHeight + 'px');
+    });
+    size.observe(banner);
+  }
 }
 
 function trackContactFunnel() {

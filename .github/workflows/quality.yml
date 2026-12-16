@@ -25,7 +25,9 @@ jobs:
           node --check js/app.js
           node --check js/i18n.js
           node --check js/analytics.js
-          node --check js/sculpture.js
+          node --check js/atlantic.js
+          node --check js/screens.js
+          node --check scripts/check_horizonte.cjs
           node --check js/motion.js
       - name: DOM and motion regression tests
         env:

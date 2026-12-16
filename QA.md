@@ -1,3 +1,18 @@
+# Horizonte — 16 de dezembro de 2026
+
+[Publicação da V4 com tema escuro e três ilhas](https://github.com/lumisland-software/lumisland-site/issues/21)
+
+- No Chrome, as 66 páginas foram abertas a 1440 × 900 e 360 × 800. Os testes
+  abrangeram a navegação, o consentimento, os seis idiomas, o movimento reduzido
+  e a leitura sem JavaScript. O formulário foi submetido apenas ao recetor local.
+- A posição e a área clicável dos três nomes e das ilhas foram verificadas
+  em 30 dimensões de ecrã, nas seis línguas, com e sem aviso de consentimento.
+- A verificação móvel utilizou emulação no Chrome. O percurso de teste está em
+  `scripts/check_horizonte.cjs`. Inclui clique, toque, arrasto, teclado, iluminação,
+  som opcional, ampliação e navegação pelas galerias.
+- Os nove ecrãs das aplicações contêm dados de demonstração e mantêm a imagem
+  original. As legendas acompanham o idioma selecionado.
+
 # Verificação da repaginação — 23 de setembro de 2026
 
 ## Âmbito e publicação

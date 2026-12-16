@@ -56,5 +56,7 @@ class Preview(SimpleHTTPRequestHandler):
 
 if __name__ == '__main__':
     os.chdir(ROOT)
-    print('Preview: http://127.0.0.1:4174', flush=True)
-    ThreadingHTTPServer(('127.0.0.1', 4174), Preview).serve_forever()
+    print('Preview: http://127.0.0.1:4179', flush=True)
+    # Multiple local browsers can request styles, fonts and scripts at once.
+    ThreadingHTTPServer.request_queue_size = 128
+    ThreadingHTTPServer(('127.0.0.1', 4179), Preview).serve_forever()

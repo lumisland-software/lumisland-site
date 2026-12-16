@@ -171,3 +171,49 @@ test('cookie copy and policy URL track the locale, rejection remains local', asy
     assert.equal(w.document.querySelector('script[data-meta-pixel]'), null);
   } finally { dom.window.close(); }
 });
+
+test('island navigation keeps localized routes and labels when canvas is unavailable', async () => {
+  const dom = await open('/');
+  try {
+    const w = dom.window;
+    const get = selector => w.document.querySelector(selector);
+    w.matchMedia = () => ({ matches: false, addEventListener() {} });
+    w.cancelAnimationFrame = () => {};
+    w.HTMLCanvasElement.prototype.getContext = () => null;
+    w.eval(fs.readFileSync(path.join(root, 'js/atlantic.js'), 'utf8'));
+    assert.equal(get('.motion-toggle').hidden, true);
+    assert.equal(get('.sound-toggle').hidden, true);
+    get('.prev-isle').click();
+    assert.equal(get('.sky-word.current').textContent, 'TVDE');
+    const destination = () => get('.destination:not([hidden]) a').getAttribute('href');
+    assert.equal(destination(), '/tvde/');
+    assert.equal(get('.night-toggle').getAttribute('aria-pressed'), 'true');
+    get('.night-toggle').click();
+    assert.equal(get('.studio-hero').classList.contains('night'), false);
+    get('.night-toggle').click();
+    await change(w, 'en-GB');
+    assert.equal(get('.next-isle').getAttribute('aria-label'), 'Next island');
+    assert.equal(get('.night-toggle').getAttribute('aria-pressed'), 'true');
+    assert.equal(destination(), '/en/tvde/');
+    get('.next-isle').click();
+    const links = [...w.document.querySelectorAll('a.isle')];
+    assert.deepEqual(links.map(a => a.getAttribute('href')), ['/en/aurea/', '/en/oficina/', '/en/tvde/']);
+    assert.equal(links[0].getAttribute('aria-label'), 'Get to know Áurea');
+    assert.equal(destination(), '/en/aurea/');
+    assert.equal(get('.studio-hero').classList.contains('night'), true);
+    assert.equal(get('.isle[data-place=here] img').getAttribute('src'), '/assets/images/lumisland-780.webp');
+    w.eval(fs.readFileSync(path.join(root, 'js/screens.js'), 'utf8'));
+    assert.equal(w.document.querySelectorAll('.screens img').length, 9);
+    get('.screen-next').click();
+    const shot = () => get('.screen-slide:not([hidden]) img');
+    assert.equal(shot().getAttribute('src'), '/assets/screens/aurea-2.png');
+    assert.equal(shot().alt, 'Daily overview');
+    await change(w, 'pt-PT');
+    assert.equal(destination(), '/aurea/');
+    assert.equal(shot().alt, 'Painel diário');
+    get('.screen-next').click();
+    assert.equal(shot().getAttribute('src'), '/assets/screens/aurea-3.png');
+    get('.screen-next').click();
+    assert.equal(shot().getAttribute('src'), '/assets/screens/aurea-1.png');
+  } finally { dom.window.close(); }
+});

@@ -16,10 +16,10 @@ ORIGIN = 'https://lumisland.pt'
 LANGUAGES = {'pt-PT': '', **{locale: '/' + locale[:2] for locale in LOCALES}}
 NAMES = ('Português', 'English', 'Español', 'Français', 'Deutsch', 'Italiano')
 NOINDEX = {'/404.html', '/obrigado.html'}
-IMAGES = {'/': 'portfolio-automacao.webp', '/sobre/': 'portfolio-automacao.webp',
-          '/aurea/': 'aurea-multissetorial-hero.webp', '/oficina/': 'lumisland-workshop-hero.png',
-          '/tvde/': 'portfolio-frotas.webp', '/criacao-de-sites/': 'portfolio-websites.webp'}
-VERSION = '20261014-2'
+IMAGES = {'/': 'images/horizonte.jpg', '/sobre/': 'images/horizonte.jpg',
+          '/aurea/': 'screens/aurea-1.png', '/oficina/': 'screens/oficina-1.png',
+          '/tvde/': 'screens/tvde-1.png', '/criacao-de-sites/': 'images/portfolio-websites.webp'}
+VERSION = '20261216-5'
 
 
 def route(path):
@@ -156,7 +156,7 @@ def metadata(source, path, locale, dictionary):
                            'og:site_name': 'Lumisland', 'og:title': title, 'og:description': description,
                            'og:url': url}.items(): meta(key, value)
         if path in IMAGES:
-            image = ORIGIN + '/assets/images/' + IMAGES[path]
+            image = ORIGIN + '/assets/' + IMAGES[path]
             meta('og:image', image)
             meta('twitter:card', 'summary_large_image')
             meta('twitter:image', image)

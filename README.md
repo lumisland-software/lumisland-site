@@ -2,17 +2,25 @@
 
 Site institucional da Lumisland, publicado em `https://lumisland.pt/` pelo GitHub
 Pages a partir da raiz da branch `main`. A configuração foi confirmada na API do
-GitHub em 23 de setembro de 2026. A publicação ocorre após push autorizado.
+GitHub em 16 de dezembro de 2026. A publicação ocorre após push autorizado.
+
+## Versão escolhida
+
+[Horizonte, #20](https://github.com/lumisland-software/lumisland-site/issues/20)
+combina a abertura interativa do Arquipélago com o portefólio do Oceano.
+A [edição publicada, #21](https://github.com/lumisland-software/lumisland-site/issues/21)
+abre em modo noturno. Cada ilha liga diretamente à descrição da aplicação no idioma
+da página. As versões anteriores estão arquivadas em separado.
 
 ## Pré-visualização e verificação
 
-O site continua estático, sem dependências de frontend ou etapa de build.
+A prévia serve diretamente os ficheiros estáticos.
 
 ```powershell
 python scripts/preview.py
 ```
 
-Abrir `http://127.0.0.1:4174/`. O servidor liga apenas à máquina local e não guarda
+Abrir `http://127.0.0.1:4179/`. O servidor liga apenas à máquina local e não guarda
 cache dos ficheiros durante a revisão. `?qa-form=1` substitui o destino do formulário
 por um recetor local que não guarda dados nem envia e-mails. `?qa-nojs=1` permite
 verificar o conteúdo sem scripts. Estes modos existem apenas no servidor local.
@@ -20,11 +28,29 @@ verificar o conteúdo sem scripts. Estes modos existem apenas no servidor local.
 ```powershell
 python scripts/check_site.py
 node --check js/app.js
-node --check js/sculpture.js
+node --check js/atlantic.js
 ```
 
-A identidade partilhada está em `css/premium.css`, documentada em `DESIGN.md`.
-`QA.md` regista a verificação da repaginação de setembro de 2026.
+O sistema visual partilhado está em `css/premium.css` e `css/atlantic.css`, documentado em `DESIGN.md`.
+`QA.md` regista os testes locais da nova versão e o histórico de verificações.
+
+## Horizonte
+
+As três ilhas permitem navegar por clique, toque ou teclado. Os efeitos em
+Canvas e o áudio são geridos por `js/atlantic.js`. O portefólio e as páginas
+de produto usam `js/screens.js` para ampliar as capturas. Os nove PNG em
+`assets/screens/` foram obtidos em ambientes locais com dados fictícios.
+O fundo de contacto mantém o céu ao pôr do sol da V3.
+
+Com o Chrome instalado e a prévia em execução, testar a navegação por teclado,
+o toque, a mudança de iluminação e as galerias. Instalar as dependências de
+teste fora da raiz publicada.
+
+```powershell
+$env:LUMISLAND_TEST_MODULES = Join-Path $env:TEMP 'lumisland-test-tools'
+npm install --prefix $env:LUMISLAND_TEST_MODULES playwright@1.66.0 jsdom@30.1.2 --no-audit --no-fund
+node scripts/check_horizonte.cjs
+```
 
 ## Estrutura
 
@@ -40,7 +66,7 @@ A identidade partilhada está em `css/premium.css`, documentada em `DESIGN.md`.
 ## SEO, idiomas e publicação
 
 Produção atual: GitHub Pages, branch `main`, raiz `/`, domínio `lumisland.pt`.
-O site continua estático, sem framework nem novas dependências em runtime.
+As ilhas, os efeitos e as capturas das aplicações são servidos pelo próprio site.
 Os novos testes em `.github/workflows/quality.yml` correm após push e em PRs;
 não substituem a validação anterior ao push nem bloqueiam o deploy Pages legado.
 
@@ -81,7 +107,7 @@ rastreio sem exigir ficheiros específicos de IA. Não se promete citação em I
 Após o deploy Pages terminar, `python scripts/check_live.py` compara os 66 HTML,
 sitemap, robots e assets alterados com a versão local, e confirma 404 para uma
 rota inexistente e os dois retratos removidos. Para a prévia usar
-`python scripts/check_live.py --origin http://127.0.0.1:4174`.
+`python scripts/check_live.py --origin http://127.0.0.1:4179`.
 
 ## Configuração alternativa no Cloudflare Pages
 

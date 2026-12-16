@@ -3,7 +3,7 @@
   "short_name": "Lumisland",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#081220",
-  "theme_color": "#101827",
+  "background_color": "#090e17",
+  "theme_color": "#090e17",
   "icons": [{"src":"assets/icons/favicon.svg","sizes":"any","type":"image/svg+xml"}]
 }

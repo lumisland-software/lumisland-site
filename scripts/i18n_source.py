@@ -14,7 +14,7 @@ DYNAMIC_COPY = [
     'Indique um endereço de e-mail válido, como nome@empresa.pt.',
     'Verifique os campos assinalados. Os seus dados foram mantidos.',
     'A encaminhar o pedido para envio…', 'A enviar…',
-    '▷ Retomar animação', 'Ⅱ Pausar animação',
+    'Retomar animação', 'Pausar animação',
 ]
 ATTRS = ('aria-label', 'title', 'placeholder', 'alt')
 META = ('description', 'og:title', 'og:description', 'twitter:title', 'twitter:description')

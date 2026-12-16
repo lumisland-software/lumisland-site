@@ -3,7 +3,7 @@
   'use strict';
   const locales = ['pt-PT', 'en-GB', 'es-ES', 'fr-FR', 'de-DE', 'it-IT'];
   const names = ['Português', 'English', 'Español', 'Français', 'Deutsch', 'Italiano'];
-  const version = '20261014-2';
+  const version = '20261216-5';
   const sourceLocale = 'pt-PT';
   const key = 'lumisland_locale';
   const normalize = value => value.trim().replace(/\s+/g, ' ');
@@ -47,6 +47,7 @@
   const status = document.createElement('span');
   status.className = 'locale-status';
   status.setAttribute('role', 'status');
+  box.dataset.code = locale.slice(0, 2);
   box.append(select, status);
   const header = document.querySelector('.header-inner');
   if (header) header.append(box);
@@ -138,6 +139,7 @@
     document.querySelector('.locale-links')?.setAttribute('aria-label', translate('Idioma'));
     if (document.documentElement.lang !== locale) document.documentElement.lang = locale;
     select.value = pendingLocale || locale;
+    box.dataset.code = select.value.slice(0, 2);
     select.setAttribute('aria-label', translate('Idioma'));
     observe();
   }
